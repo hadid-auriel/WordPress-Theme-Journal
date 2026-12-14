@@ -1,0 +1,19 @@
+/*
+Theme Name: JIS UIN Palopo
+Theme URI: https://jis.ejournal.uinpalopo.ac.id/
+Author: UIN Palopo
+Author URI: https://uinpalopo.ac.id/
+Description: Academic Journal Discovery Platform theme for Journal of Islamic Studies (JIS), UIN Palopo. Apple-inspired, minimalist, performance- and SEO-first theme for showcasing Islamic studies journals, publications, and research categories.
+Version: 1.0.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 7.4
+License: GNU General Public License v2 or later
+License URI: https://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: jis-uinpalopo
+Tags: education, blog, custom-colors, custom-logo, custom-menu, featured-images, threaded-comments, translation-ready
+
+This is the required WordPress stylesheet header. Actual presentational
+styles are enqueued from assets/css/style.css (see functions.php) so they
+can be cached, minified and versioned independently of this file.
+*/

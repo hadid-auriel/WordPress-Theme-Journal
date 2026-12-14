@@ -1,0 +1,6 @@
+body {
+	font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+	color: #1d1d1f;
+}
+h1, h2, h3, h4 { font-weight: 650; letter-spacing: -0.01em; }
+a { color: #087a5b; }
