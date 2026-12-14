@@ -1,4 +1,4 @@
-# JIS UIN Palopo — WordPress Theme
+# JIS UIN Palopo [WordPress Theme]
 
 An Apple-inspired, performance- and SEO-first WordPress theme for an
 Academic Journal Discovery Platform, built for the Journal of Islamic
